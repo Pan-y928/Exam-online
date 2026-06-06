@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="160" viewBox="0 0 220 160" role="img" aria-labelledby="title">
+  <title id="title">Four small squares</title>
+  <rect width="220" height="160" fill="#f8fbff"/>
+  <g fill="#edf7ff" stroke="#2878b8" stroke-width="4">
+    <rect x="54" y="28" width="44" height="44"/>
+    <rect x="104" y="28" width="44" height="44"/>
+    <rect x="54" y="78" width="44" height="44"/>
+    <rect x="104" y="78" width="44" height="44"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="320" viewBox="0 0 520 320" role="img" aria-labelledby="title desc">
+  <title id="title">Rectangle diagram</title>
+  <desc id="desc">A rectangle labelled 9 cm along the length and 6 cm along the width.</desc>
+  <rect width="520" height="320" fill="#f8fbff"/>
+  <rect x="90" y="80" width="340" height="180" fill="#edf7ff" stroke="#2878b8" stroke-width="4"/>
+  <line x1="90" y1="280" x2="430" y2="280" stroke="#17324d" stroke-width="3"/>
+  <line x1="90" y1="272" x2="90" y2="288" stroke="#17324d" stroke-width="3"/>
+  <line x1="430" y1="272" x2="430" y2="288" stroke="#17324d" stroke-width="3"/>
+  <text x="260" y="306" fill="#17324d" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">9 cm</text>
+  <line x1="60" y1="80" x2="60" y2="260" stroke="#17324d" stroke-width="3"/>
+  <line x1="52" y1="80" x2="68" y2="80" stroke="#17324d" stroke-width="3"/>
+  <line x1="52" y1="260" x2="68" y2="260" stroke="#17324d" stroke-width="3"/>
+  <text x="34" y="176" fill="#17324d" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" transform="rotate(-90 34 176)">6 cm</text>
+</svg>

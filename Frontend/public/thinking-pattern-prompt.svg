@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="220" viewBox="0 0 560 220" role="img" aria-labelledby="title">
+  <title id="title">Shape pattern: circle, triangle, circle, triangle, blank</title>
+  <rect width="560" height="220" fill="#f8fbff"/>
+  <g stroke="#2878b8" stroke-width="5" fill="#edf7ff">
+    <circle cx="90" cy="110" r="42"/>
+    <path d="M190 68l48 84h-96z" stroke-linejoin="round"/>
+    <circle cx="310" cy="110" r="42"/>
+    <path d="M410 68l48 84h-96z" stroke-linejoin="round"/>
+  </g>
+  <rect x="482" y="68" width="76" height="84" rx="8" fill="#ffffff" stroke="#526070" stroke-width="4" stroke-dasharray="10 8"/>
+  <text x="520" y="122" fill="#526070" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">?</text>
+</svg>

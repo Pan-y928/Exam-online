@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="160" viewBox="0 0 220 160" role="img" aria-labelledby="title">
+  <title id="title">Four circles</title>
+  <rect width="220" height="160" fill="#f8fbff"/>
+  <g fill="#edf7ff" stroke="#2878b8" stroke-width="4">
+    <circle cx="78" cy="52" r="24"/>
+    <circle cx="132" cy="52" r="24"/>
+    <circle cx="78" cy="106" r="24"/>
+    <circle cx="132" cy="106" r="24"/>
+  </g>
+</svg>

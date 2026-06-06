@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="160" viewBox="0 0 220 160" role="img" aria-labelledby="title">
+  <title id="title">Four diamonds</title>
+  <rect width="220" height="160" fill="#f8fbff"/>
+  <g fill="#edf7ff" stroke="#2878b8" stroke-width="4" stroke-linejoin="round">
+    <path d="M76 28l28 28-28 28-28-28z"/>
+    <path d="M144 28l28 28-28 28-28-28z"/>
+    <path d="M76 82l28 28-28 28-28-28z"/>
+    <path d="M144 82l28 28-28 28-28-28z"/>
+  </g>
+</svg>
